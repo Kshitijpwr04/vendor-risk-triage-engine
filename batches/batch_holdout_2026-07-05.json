@@ -1,0 +1,26 @@
+{
+  "dataset_used": {
+    "vendor_profiles": "data/processed/vendor_profiles.json",
+    "questionnaire_responses": "data/processed/questionnaire_responses.json",
+    "vendor_count": 40
+  },
+  "vendors_processed": 40,
+  "auto_cleared": 23,
+  "flagged": 17,
+  "tickets_by_severity": {
+    "medium": 17,
+    "low": 1
+  },
+  "detection_recall_against_planted_gaps": {
+    "planted_total": 5,
+    "detected": 1,
+    "recall": 0.2,
+    "missed": [
+      "V-0046/Q3",
+      "V-0091/Q4",
+      "V-0112/Q7",
+      "V-0127/Q1"
+    ]
+  },
+  "estimated_manual_review_hours_saved": 5.8
+}

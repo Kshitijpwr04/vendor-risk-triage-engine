@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vendor Risk Triage — Dashboard</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #12161f;
+    --panel-border: #232936;
+    --text: #e6e9ef;
+    --text-dim: #8b93a3;
+    --text-faint: #5c6373;
+    --accent: #4d8dff;
+
+    --sev-critical: #e5484d;
+    --sev-high: #f0a341;
+    --sev-medium: #6b7280;
+    --sev-low: #a8afbb;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  header.top {
+    padding: 24px 32px 0;
+    border-bottom: 1px solid var(--panel-border);
+  }
+
+  header.top h1 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  header.top .subtitle {
+    margin: 0 0 20px;
+    font-size: 13px;
+    color: var(--text-dim);
+  }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 32px 60px;
+  }
+
+  section {
+    margin-bottom: 28px;
+  }
+
+  h2.section-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-dim);
+    margin: 0 0 12px;
+  }
+
+  /* --- Batch strip --- */
+  #batch-strip {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 0 32px 16px;
+    margin: 0;
+  }
+
+  .batch-chip {
+    flex: 0 0 auto;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--panel-border);
+    background: var(--panel);
+    color: var(--text-dim);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
+  }
+
+  .batch-chip:hover {
+    border-color: var(--accent);
+    color: var(--text);
+  }
+
+  .batch-chip.selected {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  /* --- Metric cards --- */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .metric-card {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+
+  .metric-card .value {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  .metric-card .label {
+    margin-top: 6px;
+    font-size: 12.5px;
+    color: var(--text-dim);
+  }
+
+  /* --- Severity breakdown --- */
+  .severity-panel {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    padding: 20px 22px;
+  }
+
+  .stacked-bar {
+    display: flex;
+    width: 100%;
+    height: 14px;
+    border-radius: 7px;
+    overflow: hidden;
+    background: #1a1f2a;
+    margin-bottom: 16px;
+  }
+
+  .stacked-bar .segment {
+    height: 100%;
+    transition: width 0.3s ease;
+  }
+
+  .severity-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-dim);
+  }
+
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    flex: 0 0 auto;
+  }
+
+  .legend-item strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* --- Detector evaluation --- */
+  .detector-panel {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    padding: 22px 24px;
+  }
+
+  .detector-numbers {
+    display: flex;
+    gap: 48px;
+    margin-bottom: 16px;
+  }
+
+  .detector-stat .big {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .detector-stat.known .big { color: #5fd39d; }
+  .detector-stat.holdout .big { color: #f0a341; }
+
+  .detector-stat .small {
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: var(--text-dim);
+  }
+
+  .detector-note {
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--text-dim);
+    border-top: 1px solid var(--panel-border);
+    padding-top: 14px;
+  }
+
+  /* --- Ticket board --- */
+  .board-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .board-note {
+    margin-top: 14px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--text-dim);
+  }
+
+  .board-column {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    min-height: 200px;
+    max-height: 640px;
+  }
+
+  .board-column-header {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--panel-border);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .board-column-header .count {
+    background: #1a1f2a;
+    color: var(--text);
+    border-radius: 999px;
+    padding: 1px 9px;
+    font-size: 11.5px;
+  }
+
+  .board-column-body {
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ticket-card {
+    background: #171c26;
+    border: 1px solid var(--panel-border);
+    border-left: 3px solid var(--sev-low);
+    border-radius: 6px;
+    padding: 9px 11px;
+    font-size: 12.5px;
+  }
+
+  .ticket-card .vendor {
+    font-weight: 600;
+    margin-bottom: 3px;
+  }
+
+  .ticket-card .control-area {
+    color: var(--text-dim);
+    margin-bottom: 3px;
+  }
+
+  .ticket-card .qid {
+    display: inline-block;
+    font-size: 11px;
+    color: var(--text-faint, var(--text-dim));
+    background: #1a1f2a;
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+
+  .empty-column {
+    color: var(--text-dim);
+    font-size: 12.5px;
+    padding: 16px 14px;
+    text-align: center;
+  }
+
+  .loading, .error {
+    padding: 40px 32px;
+    color: var(--text-dim);
+    font-size: 14px;
+  }
+
+  .error { color: var(--sev-critical); }
+</style>
+</head>
+<body>
+  <header class="top">
+    <h1>Vendor Risk Triage — Dashboard</h1>
+    <p class="subtitle" id="subtitle">Loading…</p>
+  </header>
+
+  <nav id="batch-strip"></nav>
+
+  <main id="main-content">
+    <div class="loading" id="loading">Loading batch data…</div>
+  </main>
+
+<script>
+  const SEVERITY_ORDER = ['critical', 'high', 'medium', 'low'];
+  const SEVERITY_COLORS = {
+    critical: 'var(--sev-critical)',
+    high: 'var(--sev-high)',
+    medium: 'var(--sev-medium)',
+    low: 'var(--sev-low)',
+  };
+  const SEVERITY_LABELS = {
+    critical: 'Critical',
+    high: 'High',
+    medium: 'Medium',
+    low: 'Low',
+  };
+
+  // Sourced from batches/detection_methodology_notes.md's conclusion --
+  // hardcoded here rather than parsed from markdown at runtime, since the
+  // two recall numbers themselves are already plain JSON fields on the
+  // batch object.
+  const DETECTOR_NOTE =
+    '100% reflects a detector tuned to known examples; 20% on held-out gaps ' +
+    'reflects its real generalization — the gap between those two numbers is ' +
+    'the honest measure of how much this detector actually "understands" ' +
+    'versus how much it has memorized.';
+
+  const BOARD_COLUMNS = [
+    { key: 'open', label: 'Open', statuses: ['open', 'evidence_requested', 'evidence_received'] },
+    { key: 'under_review', label: 'Under Review', statuses: ['under_review'] },
+    { key: 'remediation_in_progress', label: 'Remediation In Progress', statuses: ['remediation_plan_agreed', 'remediation_in_progress'] },
+    { key: 'closed', label: 'Closed / Risk Accepted', statuses: ['verified_closed', 'risk_accepted'] },
+  ];
+
+  let batches = [];   // [{ filename, dateLabel, data }], newest first
+  let tickets = [];   // shared current ticket state, independent of selected batch
+  let selectedIndex = 0;
+
+  async function fetchJSON(path) {
+    const res = await fetch(path);
+    if (!res.ok) throw new Error(`Failed to fetch ${path}: ${res.status}`);
+    return res.json();
+  }
+
+  async function init() {
+    try {
+      const index = await fetchJSON('../batches/index.json');
+      const filenames = index.batches || [];
+
+      batches = await Promise.all(
+        filenames.map(async (filename) => ({
+          filename,
+          dateLabel: filename.replace(/^batch_/, '').replace(/\.json$/, ''),
+          data: await fetchJSON('../batches/' + filename),
+        }))
+      );
+      batches.sort((a, b) => b.dateLabel.localeCompare(a.dateLabel));
+
+      tickets = await fetchJSON('../data/processed/tickets.json');
+
+      renderBatchStrip();
+      selectBatch(0);
+    } catch (err) {
+      document.getElementById('main-content').innerHTML =
+        `<div class="error">Failed to load dashboard data: ${err.message}</div>`;
+      document.getElementById('subtitle').textContent = 'Error loading data';
+    }
+  }
+
+  function renderBatchStrip() {
+    const strip = document.getElementById('batch-strip');
+    strip.innerHTML = '';
+    batches.forEach((b, i) => {
+      const chip = document.createElement('button');
+      chip.className = 'batch-chip' + (i === selectedIndex ? ' selected' : '');
+      chip.textContent = b.dateLabel;
+      chip.addEventListener('click', () => selectBatch(i));
+      strip.appendChild(chip);
+    });
+  }
+
+  function selectBatch(i) {
+    selectedIndex = i;
+    document.querySelectorAll('.batch-chip').forEach((chip, idx) => {
+      chip.classList.toggle('selected', idx === i);
+    });
+
+    const batch = batches[i].data;
+    const ds = batch.dataset_used || {};
+    document.getElementById('subtitle').textContent =
+      `Batch: ${batches[i].dateLabel} · ${ds.vendor_count ?? batch.vendors_processed} vendors processed`;
+
+    renderMain(batch);
+  }
+
+  function renderMain(batch) {
+    const main = document.getElementById('main-content');
+    main.innerHTML = `
+      <section id="metrics"></section>
+      <section id="severity">
+        <h2 class="section-title">Severity Breakdown</h2>
+        <div class="severity-panel" id="severity-panel"></div>
+      </section>
+      <section id="detector">
+        <h2 class="section-title">Detector Evaluation</h2>
+        <div class="detector-panel" id="detector-panel"></div>
+      </section>
+      <section id="board">
+        <h2 class="section-title">Ticket Board</h2>
+        <div class="board-grid" id="board-grid"></div>
+        <p class="board-note">Ticket board reflects current live state, independent of the batch selected above. Batches currently store point-in-time summary metrics only, not historical ticket snapshots.</p>
+      </section>
+    `;
+
+    renderMetrics(batch);
+    renderSeverity(batch);
+    renderDetector(batch);
+    renderBoard();
+  }
+
+  function renderMetrics(batch) {
+    const items = [
+      { value: batch.vendors_processed, label: 'Vendors Processed' },
+      { value: batch.auto_cleared, label: 'Auto-Cleared' },
+      { value: batch.flagged, label: 'Flagged for Review' },
+      { value: batch.estimated_manual_review_hours_saved, label: 'Est. Hours Saved' },
+    ];
+    const grid = document.createElement('div');
+    grid.className = 'metrics-grid';
+    grid.innerHTML = items.map(item => `
+      <div class="metric-card">
+        <div class="value">${item.value}</div>
+        <div class="label">${item.label}</div>
+      </div>
+    `).join('');
+    document.getElementById('metrics').innerHTML = '';
+    document.getElementById('metrics').appendChild(grid);
+  }
+
+  function renderSeverity(batch) {
+    const counts = batch.tickets_by_severity || {};
+    const total = SEVERITY_ORDER.reduce((sum, s) => sum + (counts[s] || 0), 0);
+
+    const bar = SEVERITY_ORDER.map(sev => {
+      const count = counts[sev] || 0;
+      const pct = total > 0 ? (count / total * 100) : 0;
+      return `<div class="segment" style="width:${pct}%; background:${SEVERITY_COLORS[sev]}"></div>`;
+    }).join('');
+
+    const legend = SEVERITY_ORDER.map(sev => {
+      const count = counts[sev] || 0;
+      return `
+        <div class="legend-item">
+          <span class="legend-dot" style="background:${SEVERITY_COLORS[sev]}"></span>
+          <span><strong>${count}</strong> ${SEVERITY_LABELS[sev]}</span>
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('severity-panel').innerHTML = `
+      <div class="stacked-bar">${bar}</div>
+      <div class="severity-legend">${legend}</div>
+    `;
+  }
+
+  function renderDetector(batch) {
+    const known = batch.detector_recall_known_examples;
+    const holdout = batch.detector_recall_holdout;
+    document.getElementById('detector-panel').innerHTML = `
+      <div class="detector-numbers">
+        <div class="detector-stat known">
+          <div class="big">${Math.round(known * 100)}%</div>
+          <div class="small">recall on known gaps</div>
+        </div>
+        <div class="detector-stat holdout">
+          <div class="big">${Math.round(holdout * 100)}%</div>
+          <div class="small">recall on held-out gaps</div>
+        </div>
+      </div>
+      <div class="detector-note">${DETECTOR_NOTE}</div>
+    `;
+  }
+
+  function bucketForStatus(status) {
+    const col = BOARD_COLUMNS.find(c => c.statuses.includes(status));
+    return col ? col.key : 'open';
+  }
+
+  function renderBoard() {
+    const grid = document.getElementById('board-grid');
+    grid.innerHTML = '';
+
+    BOARD_COLUMNS.forEach(col => {
+      const colTickets = tickets.filter(t => bucketForStatus(t.status) === col.key);
+
+      const column = document.createElement('div');
+      column.className = 'board-column';
+
+      const cardsHTML = colTickets.length
+        ? colTickets.map(t => `
+            <div class="ticket-card" style="border-left-color:${SEVERITY_COLORS[t.severity] || 'var(--sev-low)'}">
+              <div class="vendor">${escapeHTML(t.vendor_name)}</div>
+              <div class="control-area">${escapeHTML(t.control_area)}</div>
+              <span class="qid">${escapeHTML(t.question_id)}</span>
+            </div>
+          `).join('')
+        : `<div class="empty-column">No tickets</div>`;
+
+      column.innerHTML = `
+        <div class="board-column-header">
+          <span>${col.label}</span>
+          <span class="count">${colTickets.length}</span>
+        </div>
+        <div class="board-column-body">${cardsHTML}</div>
+      `;
+
+      grid.appendChild(column);
+    });
+  }
+
+  function escapeHTML(str) {
+    const div = document.createElement('div');
+    div.textContent = str == null ? '' : String(str);
+    return div.innerHTML;
+  }
+
+  init();
+</script>
+</body>
+</html>

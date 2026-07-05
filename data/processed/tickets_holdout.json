@@ -1,0 +1,524 @@
+[
+  {
+    "ticket_id": "TCK-2026-0001",
+    "vendor_id": "V-0091",
+    "vendor_name": "Pixlr",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0002",
+    "vendor_id": "V-0123",
+    "vendor_name": "Kaspersky",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0003",
+    "vendor_id": "V-0123",
+    "vendor_name": "Kaspersky",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Physical Access Controls (PE-3)",
+    "question_id": "Q9",
+    "finding_summary": "Response for Q9 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not yet\").",
+    "severity": "low",
+    "severity_basis": "control weight: low + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Confirm and document physical access control evidence covering all facilities in scope.",
+    "sla_due_days": 90,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0004",
+    "vendor_id": "V-0130",
+    "vendor_name": "AgriMetSoft",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0005",
+    "vendor_id": "V-0134",
+    "vendor_name": "BIO-key International",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0006",
+    "vendor_id": "V-0151",
+    "vendor_name": "Buzzsprout",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0007",
+    "vendor_id": "V-0203",
+    "vendor_name": "Instapaper",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0008",
+    "vendor_id": "V-0253",
+    "vendor_name": "Crowdcast",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0009",
+    "vendor_id": "V-0255",
+    "vendor_name": "Shores Beyond",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0010",
+    "vendor_id": "V-0323",
+    "vendor_name": "BuddyPress",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0011",
+    "vendor_id": "V-0334",
+    "vendor_name": "OneLogin",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0012",
+    "vendor_id": "V-0436",
+    "vendor_name": "Meltwater",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0013",
+    "vendor_id": "V-0440",
+    "vendor_name": "IcoMoon",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0014",
+    "vendor_id": "V-0445",
+    "vendor_name": "Clockify",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0015",
+    "vendor_id": "V-0463",
+    "vendor_name": "MAMP",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0016",
+    "vendor_id": "V-0466",
+    "vendor_name": "Riosoft",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0017",
+    "vendor_id": "V-0476",
+    "vendor_name": "DocSend",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  },
+  {
+    "ticket_id": "TCK-2026-0018",
+    "vendor_id": "V-0500",
+    "vendor_name": "Amplitude",
+    "frameworks_affected": [
+      "NIST"
+    ],
+    "control_area": "Third-Party Attestation (CA-2)",
+    "question_id": "Q6",
+    "finding_summary": "Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.",
+    "severity": "medium",
+    "severity_basis": "control weight: medium + no vendor-context escalation + no real-world signal match",
+    "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
+    "sla_due_days": 60,
+    "created_date": "2026-07-05",
+    "status": "open",
+    "status_lifecycle": [
+      "open",
+      "evidence_requested",
+      "evidence_received",
+      "under_review",
+      "remediation_plan_agreed",
+      "remediation_in_progress",
+      "verified_closed",
+      "risk_accepted"
+    ],
+    "reviewed_by_human": false,
+    "analyst_notes": ""
+  }
+]

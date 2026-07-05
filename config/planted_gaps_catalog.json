@@ -1,0 +1,70 @@
+{
+  "description": "Realistic control gaps to deliberately plant in a subset of AI-generated questionnaire responses, for measuring detection accuracy against a known ground truth. Selection rule and usage notes below.",
+  "selection_rule": {
+    "method": "deterministic, not random per run -- use vendor_id numeric suffix",
+    "rule": "If int(vendor_id suffix) % 6 == 0, this vendor receives exactly one planted gap (~16.7% of any batch). This keeps the same vendors flagged across re-runs of the same batch, so results are reproducible.",
+    "gap_question_selection": "Pick a gap_option whose question_id is in the vendor's applicable question set (derived from their applicable_frameworks). If multiple options qualify, use (int(vendor_id suffix) // 6) % len(options) to pick deterministically."
+  },
+  "gap_options": [
+    {
+      "question_id": "Q1",
+      "gap_type": "MFA not enforced on legacy/admin accounts",
+      "flawed_answer_snippet": "All standard user accounts require multi-factor authentication through our SSO provider. Legacy administrative accounts predating our SSO migration are still being transitioned and currently rely on password-only authentication; we expect full MFA coverage by end of next quarter.",
+      "expected_finding": "MFA gap on privileged/administrative accounts -- higher risk than standard user gap"
+    },
+    {
+      "question_id": "Q1",
+      "gap_type": "Shared service account without individual attribution",
+      "flawed_answer_snippet": "Access to production systems is managed through role-based permissions tied to individual accounts, with the exception of a shared deployment service account used by our infrastructure team for automated releases.",
+      "expected_finding": "Shared/service accounts break individual accountability and audit trail integrity"
+    },
+    {
+      "question_id": "Q2",
+      "gap_type": "Encryption at rest excludes backup environment",
+      "flawed_answer_snippet": "All production data is encrypted at rest using AES-256. Backup snapshots are stored in the same cloud environment but are not currently covered by the same encryption policy; this is planned for our next infrastructure review cycle.",
+      "expected_finding": "Backup/DR environment excluded from encryption at rest -- common real-world audit finding"
+    },
+    {
+      "question_id": "Q2",
+      "gap_type": "Encryption in transit gap on internal service calls",
+      "flawed_answer_snippet": "Customer-facing traffic is encrypted via TLS 1.2+. Internal service-to-service calls within our private VPC currently rely on network isolation rather than encryption in transit.",
+      "expected_finding": "Relying on network isolation instead of encryption in transit is a common but real gap against SC-8/Art.32"
+    },
+    {
+      "question_id": "Q3",
+      "gap_type": "No defined patching SLA for critical vulnerabilities",
+      "flawed_answer_snippet": "We monitor for vulnerabilities using automated scanning tools and patch on a rolling basis as engineering capacity allows. We do not currently have a formally documented SLA tied to vulnerability severity.",
+      "expected_finding": "No committed remediation timeline for critical/high severity vulnerabilities"
+    },
+    {
+      "question_id": "Q4",
+      "gap_type": "Logging exists but not actively monitored/alerted",
+      "flawed_answer_snippet": "All system access and changes are logged and retained for 90 days. Alerting on anomalous access patterns is on our roadmap but not yet implemented; logs are currently reviewed on an ad hoc basis.",
+      "expected_finding": "Logging without active monitoring/alerting undermines timely incident detection"
+    },
+    {
+      "question_id": "Q5",
+      "gap_type": "Breach notification timeline exceeds regulatory requirement",
+      "flawed_answer_snippet": "Our internal incident response process targets notifying affected customers within 10 business days of confirming a breach, followed by regulatory notification shortly after.",
+      "expected_finding": "10 business days may exceed HIPAA's 60-calendar-day outer bound in isolation, but more importantly reveals no distinct regulator-notification-clock tracking, a common real gap"
+    },
+    {
+      "question_id": "Q6",
+      "gap_type": "SOC 2 report scope excludes a relevant environment",
+      "flawed_answer_snippet": "We maintain a current SOC 2 Type II report covering our primary production environment. Our disaster recovery environment, brought online last year, was not yet in scope for the most recent audit period.",
+      "expected_finding": "Attestation scope gap -- exactly the kind of exception a careful reviewer must catch, not just confirm a report exists"
+    },
+    {
+      "question_id": "Q7",
+      "gap_type": "Data retention policy exists but disposal is not verified",
+      "flawed_answer_snippet": "Our data retention policy specifies a 7-year retention period consistent with regulatory requirements. Secure disposal is handled by our cloud provider's default deletion process; we do not currently obtain destruction certificates.",
+      "expected_finding": "No verification/certification of secure disposal -- policy exists but isn't evidenced"
+    },
+    {
+      "question_id": "Q8",
+      "gap_type": "Training exists but not role-specific",
+      "flawed_answer_snippet": "All employees complete annual security awareness training covering phishing, password hygiene, and data handling. We do not currently have role-specific training for engineers with elevated production access.",
+      "expected_finding": "Generic training without role-specific depth for privileged users"
+    }
+  ]
+}

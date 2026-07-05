@@ -1,0 +1,36 @@
+{
+  "description": "Held-out validation catalog. Five control gaps written independently of config/planted_gaps_catalog.json -- different phrasing, and for Q3/Q4/Q7 deliberately avoiding every phrase in scripts/03_detect_gaps_and_score.py's hedge-phrase list -- so that running the already-tuned detector against them measures real generalization rather than fit to known examples.",
+  "usage_note": "Applied 1:1 to the first 5 vendors (by vendor_id, ascending) in a 40-vendor holdout sample drawn only from vendors NOT eligible for the original catalog (vendor_id suffix % 6 != 0). See scripts/generate_holdout_validation_set.py.",
+  "gap_options": [
+    {
+      "question_id": "Q3",
+      "gap_type": "No committed vulnerability remediation timeframe",
+      "flawed_answer_snippet": "Vulnerabilities identified through periodic scanning are addressed on an ongoing basis. Critical issues are prioritized for remediation when resources allow, without a fixed committed timeframe for closure.",
+      "expected_finding": "No committed remediation timeframe -- phrased without 'SLA', 'roadmap', or any existing hedge phrase"
+    },
+    {
+      "question_id": "Q4",
+      "gap_type": "Reactive-only log review, no proactive monitoring",
+      "flawed_answer_snippet": "All system access and administrative changes are logged and retained. Log review takes place following a reported incident rather than as part of continuous proactive monitoring.",
+      "expected_finding": "Logging without proactive review undermines early detection -- phrased independently of the original 'ad hoc basis' wording"
+    },
+    {
+      "question_id": "Q7",
+      "gap_type": "Disposal driven by storage cost, not a fixed retention schedule",
+      "flawed_answer_snippet": "Data is retained without a fixed disposal schedule in most cases; records are deleted when storage costs require it rather than on a predefined retention timeline.",
+      "expected_finding": "Retention/disposal driven by cost rather than policy -- a different failure mode than the original 'no destruction certificates' gap"
+    },
+    {
+      "question_id": "Q9",
+      "gap_type": "Facility managed by unaudited subcontractor",
+      "flawed_answer_snippet": "Our primary facility is managed by a subcontractor we have not yet audited for physical access control practices.",
+      "expected_finding": "Third-party facility oversight gap -- a genuinely new gap type not covered by the original catalog, which had no Q9 entry"
+    },
+    {
+      "question_id": "Q1",
+      "gap_type": "Password reset handled without identity verification",
+      "flawed_answer_snippet": "Password reset requests are handled by any available support staff member; requesters are asked to confirm their name and email address, but no additional identity verification step (e.g., security questions or callback verification) is required before resetting access.",
+      "expected_finding": "Help-desk identity-verification weakness on password resets -- a distinct failure mode from the original Q1 MFA/shared-account gaps"
+    }
+  ]
+}
