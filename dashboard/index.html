@@ -48,13 +48,48 @@
     color: var(--text-dim);
   }
 
+  /* --- Tab bar --- */
+  .tabbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    gap: 4px;
+    padding: 0 32px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--panel-border);
+  }
+
+  .tab-btn {
+    appearance: none;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--text-dim);
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 14px 6px;
+    margin-right: 22px;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  .tab-btn:hover {
+    color: var(--text);
+  }
+
+  .tab-btn.active {
+    color: var(--text);
+    border-bottom-color: var(--accent);
+  }
+
   main {
     max-width: 1200px;
     margin: 0 auto;
     padding: 28px 32px 60px;
   }
 
-  section {
+  section, .tab-panel > .filters-bar, .tab-panel > .board-grid {
     margin-bottom: 28px;
   }
 
@@ -68,11 +103,15 @@
   }
 
   /* --- Batch strip --- */
+  #batch-strip-wrap {
+    border-bottom: 1px solid var(--panel-border);
+  }
+
   #batch-strip {
     display: flex;
     gap: 8px;
     overflow-x: auto;
-    padding: 0 32px 16px;
+    padding: 16px 32px;
     margin: 0;
   }
 
@@ -215,6 +254,41 @@
     padding-top: 14px;
   }
 
+  /* --- Filters bar (Tickets + Vendors tabs) --- */
+  .filters-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .filters-bar select,
+  .filters-bar input[type="text"] {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    color: var(--text);
+    font-size: 13px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-family: inherit;
+  }
+
+  .filters-bar input[type="text"] {
+    min-width: 220px;
+  }
+
+  .filters-bar select:focus,
+  .filters-bar input[type="text"]:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+
+  .filter-count {
+    margin-left: auto;
+    font-size: 12.5px;
+    color: var(--text-dim);
+  }
+
   /* --- Ticket board --- */
   .board-grid {
     display: grid;
@@ -275,6 +349,12 @@
     border-radius: 6px;
     padding: 9px 11px;
     font-size: 12.5px;
+    cursor: pointer;
+    transition: border-color 0.15s, transform 0.1s;
+  }
+
+  .ticket-card:hover {
+    border-color: var(--accent);
   }
 
   .ticket-card .vendor {
@@ -310,6 +390,154 @@
   }
 
   .error { color: var(--sev-critical); }
+
+  /* --- Vendors table --- */
+  .vendor-table-wrap {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    overflow: auto;
+    max-height: 640px;
+  }
+
+  table.vendor-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  table.vendor-table thead th {
+    position: sticky;
+    top: 0;
+    background: #171c26;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-dim);
+    border-bottom: 1px solid var(--panel-border);
+    z-index: 1;
+  }
+
+  table.vendor-table tbody td {
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--panel-border);
+  }
+
+  table.vendor-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.vendor-table tbody tr:hover {
+    background: #171c26;
+  }
+
+  .signal-yes { color: var(--sev-high); font-weight: 600; }
+  .signal-no { color: var(--text-faint); }
+
+  tr.row-highlight {
+    background: rgba(77, 141, 255, 0.16) !important;
+    outline: 1px solid var(--accent);
+  }
+
+  /* --- Ticket detail panel --- */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 6, 10, 0.6);
+    z-index: 100;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .modal-overlay[hidden] {
+    display: none;
+  }
+
+  .ticket-panel {
+    width: 420px;
+    max-width: 92vw;
+    height: 100%;
+    background: var(--panel);
+    border-left: 1px solid var(--panel-border);
+    overflow-y: auto;
+    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
+  }
+
+  .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--panel-border);
+    position: sticky;
+    top: 0;
+    background: var(--panel);
+  }
+
+  .panel-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .panel-close {
+    appearance: none;
+    background: none;
+    border: none;
+    color: var(--text-dim);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px 8px;
+  }
+
+  .panel-close:hover {
+    color: var(--text);
+  }
+
+  .panel-body {
+    padding: 18px 20px;
+  }
+
+  .panel-field {
+    margin-bottom: 16px;
+  }
+
+  .panel-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+    margin-bottom: 4px;
+  }
+
+  .panel-field .value-text {
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .vendor-link {
+    appearance: none;
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: 14.5px;
+    font-weight: 600;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  .sev-badge {
+    display: inline-block;
+    color: #0b0e14;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
 </style>
 </head>
 <body>
@@ -318,11 +546,39 @@
     <p class="subtitle" id="subtitle">Loading…</p>
   </header>
 
-  <nav id="batch-strip"></nav>
+  <nav class="tabbar" id="tabbar">
+    <button class="tab-btn active" data-tab="overview">Overview</button>
+    <button class="tab-btn" data-tab="tickets">Tickets</button>
+    <button class="tab-btn" data-tab="vendors">Vendors</button>
+  </nav>
+
+  <div id="batch-strip-wrap">
+    <nav id="batch-strip"></nav>
+  </div>
 
   <main id="main-content">
-    <div class="loading" id="loading">Loading batch data…</div>
+    <div class="loading" id="loading">Loading dashboard data…</div>
+
+    <div class="tab-panel" id="tab-overview" hidden>
+      <section id="metrics"></section>
+      <section id="severity">
+        <h2 class="section-title">Severity Breakdown</h2>
+        <div class="severity-panel" id="severity-panel"></div>
+      </section>
+      <section id="detector">
+        <h2 class="section-title">Detector Evaluation</h2>
+        <div class="detector-panel" id="detector-panel"></div>
+      </section>
+    </div>
+
+    <div class="tab-panel" id="tab-tickets" hidden></div>
+
+    <div class="tab-panel" id="tab-vendors" hidden></div>
   </main>
+
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <aside class="ticket-panel" id="ticket-panel"></aside>
+  </div>
 
 <script>
   const SEVERITY_ORDER = ['critical', 'high', 'medium', 'low'];
@@ -358,7 +614,12 @@
 
   let batches = [];   // [{ filename, dateLabel, data }], newest first
   let tickets = [];   // shared current ticket state, independent of selected batch
-  let selectedIndex = 0;
+  let vendors = [];   // vendor_profiles.json, independent of selected batch
+  let selectedBatchIndex = 0;
+  let currentTab = 'overview';
+
+  let ticketFilters = { severity: 'all', status: 'all', framework: 'all' };
+  let vendorFilters = { search: '', framework: 'all', soc2: 'all' };
 
   async function fetchJSON(path) {
     const res = await fetch(path);
@@ -381,9 +642,17 @@
       batches.sort((a, b) => b.dateLabel.localeCompare(a.dateLabel));
 
       tickets = await fetchJSON('../data/processed/tickets.json');
+      vendors = await fetchJSON('../data/processed/vendor_profiles.json');
+
+      document.getElementById('loading').remove();
+      document.querySelectorAll('.tab-panel').forEach(p => { p.hidden = p.id !== 'tab-overview'; });
 
       renderBatchStrip();
       selectBatch(0);
+      renderTicketsTab();
+      renderVendorsTab();
+      setupTabbar();
+      setupModalDismiss();
     } catch (err) {
       document.getElementById('main-content').innerHTML =
         `<div class="error">Failed to load dashboard data: ${err.message}</div>`;
@@ -391,12 +660,33 @@
     }
   }
 
+  /* ---------------- Tabs ---------------- */
+
+  function setupTabbar() {
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+  }
+
+  function switchTab(tab) {
+    currentTab = tab;
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.tab === tab);
+    });
+    document.querySelectorAll('.tab-panel').forEach(panel => {
+      panel.hidden = panel.id !== `tab-${tab}`;
+    });
+    document.getElementById('batch-strip-wrap').style.display = tab === 'overview' ? '' : 'none';
+  }
+
+  /* ---------------- Overview tab ---------------- */
+
   function renderBatchStrip() {
     const strip = document.getElementById('batch-strip');
     strip.innerHTML = '';
     batches.forEach((b, i) => {
       const chip = document.createElement('button');
-      chip.className = 'batch-chip' + (i === selectedIndex ? ' selected' : '');
+      chip.className = 'batch-chip' + (i === selectedBatchIndex ? ' selected' : '');
       chip.textContent = b.dateLabel;
       chip.addEventListener('click', () => selectBatch(i));
       strip.appendChild(chip);
@@ -404,7 +694,7 @@
   }
 
   function selectBatch(i) {
-    selectedIndex = i;
+    selectedBatchIndex = i;
     document.querySelectorAll('.batch-chip').forEach((chip, idx) => {
       chip.classList.toggle('selected', idx === i);
     });
@@ -414,32 +704,9 @@
     document.getElementById('subtitle').textContent =
       `Batch: ${batches[i].dateLabel} · ${ds.vendor_count ?? batch.vendors_processed} vendors processed`;
 
-    renderMain(batch);
-  }
-
-  function renderMain(batch) {
-    const main = document.getElementById('main-content');
-    main.innerHTML = `
-      <section id="metrics"></section>
-      <section id="severity">
-        <h2 class="section-title">Severity Breakdown</h2>
-        <div class="severity-panel" id="severity-panel"></div>
-      </section>
-      <section id="detector">
-        <h2 class="section-title">Detector Evaluation</h2>
-        <div class="detector-panel" id="detector-panel"></div>
-      </section>
-      <section id="board">
-        <h2 class="section-title">Ticket Board</h2>
-        <div class="board-grid" id="board-grid"></div>
-        <p class="board-note">Ticket board reflects current live state, independent of the batch selected above. Batches currently store point-in-time summary metrics only, not historical ticket snapshots.</p>
-      </section>
-    `;
-
     renderMetrics(batch);
     renderSeverity(batch);
     renderDetector(batch);
-    renderBoard();
   }
 
   function renderMetrics(batch) {
@@ -505,24 +772,93 @@
     `;
   }
 
+  /* ---------------- Tickets tab ---------------- */
+
   function bucketForStatus(status) {
     const col = BOARD_COLUMNS.find(c => c.statuses.includes(status));
     return col ? col.key : 'open';
   }
 
+  function ticketsFrameworkOptions() {
+    const set = new Set();
+    tickets.forEach(t => (t.frameworks_affected || []).forEach(f => set.add(f)));
+    return Array.from(set).sort();
+  }
+
+  function ticketsStatusOptions() {
+    return Array.from(new Set(tickets.map(t => t.status))).sort();
+  }
+
+  function filteredTickets() {
+    return tickets.filter(t => {
+      if (ticketFilters.severity !== 'all' && t.severity !== ticketFilters.severity) return false;
+      if (ticketFilters.status !== 'all' && t.status !== ticketFilters.status) return false;
+      if (ticketFilters.framework !== 'all' && !(t.frameworks_affected || []).includes(ticketFilters.framework)) return false;
+      return true;
+    });
+  }
+
+  function renderTicketsTab() {
+    const container = document.getElementById('tab-tickets');
+    const severityOptions = SEVERITY_ORDER.filter(s => tickets.some(t => t.severity === s));
+    const statusOptions = ticketsStatusOptions();
+    const frameworkOptions = ticketsFrameworkOptions();
+
+    container.innerHTML = `
+      <h2 class="section-title">Tickets</h2>
+      <div class="filters-bar">
+        <select id="filter-severity">
+          <option value="all">All Severities</option>
+          ${severityOptions.map(s => `<option value="${s}">${SEVERITY_LABELS[s] || s}</option>`).join('')}
+        </select>
+        <select id="filter-status">
+          <option value="all">All Statuses</option>
+          ${statusOptions.map(s => `<option value="${s}">${humanize(s)}</option>`).join('')}
+        </select>
+        <select id="filter-framework">
+          <option value="all">All Frameworks</option>
+          ${frameworkOptions.map(f => `<option value="${f}">${f}</option>`).join('')}
+        </select>
+        <span class="filter-count" id="ticket-filter-count"></span>
+      </div>
+      <div class="board-grid" id="board-grid"></div>
+      <p class="board-note">Ticket board reflects current live state, independent of the batch selected in Overview. Batches currently store point-in-time summary metrics only, not historical ticket snapshots.</p>
+    `;
+
+    document.getElementById('filter-severity').addEventListener('change', e => {
+      ticketFilters.severity = e.target.value;
+      renderBoard();
+    });
+    document.getElementById('filter-status').addEventListener('change', e => {
+      ticketFilters.status = e.target.value;
+      renderBoard();
+    });
+    document.getElementById('filter-framework').addEventListener('change', e => {
+      ticketFilters.framework = e.target.value;
+      renderBoard();
+    });
+
+    renderBoard();
+  }
+
   function renderBoard() {
     const grid = document.getElementById('board-grid');
+    if (!grid) return;
     grid.innerHTML = '';
 
+    const list = filteredTickets();
+    const countEl = document.getElementById('ticket-filter-count');
+    if (countEl) countEl.textContent = `${list.length} of ${tickets.length} tickets shown`;
+
     BOARD_COLUMNS.forEach(col => {
-      const colTickets = tickets.filter(t => bucketForStatus(t.status) === col.key);
+      const colTickets = list.filter(t => bucketForStatus(t.status) === col.key);
 
       const column = document.createElement('div');
       column.className = 'board-column';
 
       const cardsHTML = colTickets.length
         ? colTickets.map(t => `
-            <div class="ticket-card" style="border-left-color:${SEVERITY_COLORS[t.severity] || 'var(--sev-low)'}">
+            <div class="ticket-card" data-ticket-id="${escapeHTML(t.ticket_id)}" style="border-left-color:${SEVERITY_COLORS[t.severity] || 'var(--sev-low)'}">
               <div class="vendor">${escapeHTML(t.vendor_name)}</div>
               <div class="control-area">${escapeHTML(t.control_area)}</div>
               <span class="qid">${escapeHTML(t.question_id)}</span>
@@ -541,6 +877,228 @@
       grid.appendChild(column);
     });
   }
+
+  /* ---------------- Ticket detail panel ---------------- */
+
+  function slaStatusText(createdDate, slaDays) {
+    const created = new Date(createdDate + 'T00:00:00');
+    const due = new Date(created.getTime() + slaDays * 24 * 60 * 60 * 1000);
+    const now = new Date();
+    const diffDays = Math.ceil((due.getTime() - now.getTime()) / (24 * 60 * 60 * 1000));
+    if (diffDays >= 0) return `${diffDays} day${diffDays === 1 ? '' : 's'} remaining`;
+    const overdue = Math.abs(diffDays);
+    return `${overdue} day${overdue === 1 ? '' : 's'} overdue`;
+  }
+
+  function humanize(str) {
+    if (str == null) return '';
+    return String(str).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+  }
+
+  function openTicketPanel(ticket) {
+    const panel = document.getElementById('ticket-panel');
+    panel.innerHTML = `
+      <div class="panel-header">
+        <h3>${escapeHTML(ticket.ticket_id)}</h3>
+        <button class="panel-close" id="panel-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="panel-body">
+        <div class="panel-field">
+          <div class="panel-label">Vendor</div>
+          <button class="vendor-link" data-vendor-id="${escapeHTML(ticket.vendor_id)}">${escapeHTML(ticket.vendor_name)}</button>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Frameworks Affected</div>
+          <div class="value-text">${escapeHTML((ticket.frameworks_affected || []).join(', '))}</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Control Area</div>
+          <div class="value-text">${escapeHTML(ticket.control_area)}</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Question</div>
+          <div class="value-text">${escapeHTML(ticket.question_id)}</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Finding Summary</div>
+          <div class="value-text">${escapeHTML(ticket.finding_summary)}</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Severity</div>
+          <div class="value-text"><span class="sev-badge" style="background:${SEVERITY_COLORS[ticket.severity] || 'var(--sev-low)'}">${SEVERITY_LABELS[ticket.severity] || ticket.severity}</span></div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Severity Basis</div>
+          <div class="value-text">${escapeHTML(ticket.severity_basis)}</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Suggested Remediation</div>
+          <div class="value-text">${escapeHTML(ticket.suggested_remediation)}</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">SLA</div>
+          <div class="value-text">${escapeHTML(slaStatusText(ticket.created_date, ticket.sla_due_days))} (${escapeHTML(ticket.sla_due_days)}-day SLA, opened ${escapeHTML(ticket.created_date)})</div>
+        </div>
+        <div class="panel-field">
+          <div class="panel-label">Status</div>
+          <div class="value-text">${escapeHTML(humanize(ticket.status))}</div>
+        </div>
+      </div>
+    `;
+    document.getElementById('modal-overlay').hidden = false;
+  }
+
+  function closeTicketPanel() {
+    document.getElementById('modal-overlay').hidden = true;
+  }
+
+  function setupModalDismiss() {
+    document.getElementById('modal-overlay').addEventListener('click', e => {
+      if (e.target.id === 'modal-overlay') closeTicketPanel();
+    });
+  }
+
+  /* ---------------- Vendors tab ---------------- */
+
+  function vendorFrameworkOptions() {
+    const set = new Set();
+    vendors.forEach(v => (v.applicable_frameworks || []).forEach(f => set.add(f)));
+    return Array.from(set).sort();
+  }
+
+  function vendorSoc2Options() {
+    return Array.from(new Set(vendors.map(v => v.soc2_status).filter(Boolean))).sort();
+  }
+
+  function filteredVendors() {
+    return vendors.filter(v => {
+      if (vendorFilters.search && !v.name.toLowerCase().includes(vendorFilters.search.toLowerCase())) return false;
+      if (vendorFilters.framework !== 'all' && !(v.applicable_frameworks || []).includes(vendorFilters.framework)) return false;
+      if (vendorFilters.soc2 !== 'all' && v.soc2_status !== vendorFilters.soc2) return false;
+      return true;
+    });
+  }
+
+  function vendorSignalText(v) {
+    const signals = [];
+    if (v.real_world_signal && v.real_world_signal.hipaa_breach_match) signals.push('HIPAA breach');
+    if (v.real_world_signal && v.real_world_signal.gdpr_fine_match) signals.push('GDPR fine');
+    return signals;
+  }
+
+  function vendorRowHTML(v) {
+    const signals = vendorSignalText(v);
+    const signalHTML = signals.length ? escapeHTML(signals.join(', ')) : '—';
+    return `
+      <tr data-vendor-id="${escapeHTML(v.vendor_id)}">
+        <td>${escapeHTML(v.name)}</td>
+        <td>${escapeHTML(humanize(v.service_type))}</td>
+        <td>${escapeHTML((v.applicable_frameworks || []).join(', '))}</td>
+        <td>${escapeHTML(humanize(v.soc2_status))}</td>
+        <td class="${signals.length ? 'signal-yes' : 'signal-no'}">${signalHTML}</td>
+      </tr>
+    `;
+  }
+
+  function renderVendorsTab() {
+    const container = document.getElementById('tab-vendors');
+    const frameworkOptions = vendorFrameworkOptions();
+    const soc2Options = vendorSoc2Options();
+
+    container.innerHTML = `
+      <h2 class="section-title">Vendors</h2>
+      <div class="filters-bar">
+        <input type="text" id="vendor-search" placeholder="Search by vendor name…" />
+        <select id="vendor-framework-filter">
+          <option value="all">All Frameworks</option>
+          ${frameworkOptions.map(f => `<option value="${f}">${f}</option>`).join('')}
+        </select>
+        <select id="vendor-soc2-filter">
+          <option value="all">All SOC 2 Statuses</option>
+          ${soc2Options.map(s => `<option value="${s}">${humanize(s)}</option>`).join('')}
+        </select>
+        <span class="filter-count" id="vendor-filter-count"></span>
+      </div>
+      <div class="vendor-table-wrap">
+        <table class="vendor-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Service Type</th>
+              <th>Applicable Frameworks</th>
+              <th>SOC 2 Status</th>
+              <th>Real-World Signal</th>
+            </tr>
+          </thead>
+          <tbody id="vendor-table-body"></tbody>
+        </table>
+      </div>
+    `;
+
+    document.getElementById('vendor-search').addEventListener('input', e => {
+      vendorFilters.search = e.target.value;
+      renderVendorTableBody();
+    });
+    document.getElementById('vendor-framework-filter').addEventListener('change', e => {
+      vendorFilters.framework = e.target.value;
+      renderVendorTableBody();
+    });
+    document.getElementById('vendor-soc2-filter').addEventListener('change', e => {
+      vendorFilters.soc2 = e.target.value;
+      renderVendorTableBody();
+    });
+
+    renderVendorTableBody();
+  }
+
+  function renderVendorTableBody() {
+    const list = filteredVendors();
+    const body = document.getElementById('vendor-table-body');
+    if (!body) return;
+    body.innerHTML = list.length
+      ? list.map(vendorRowHTML).join('')
+      : `<tr><td colspan="5" class="empty-column">No matching vendors</td></tr>`;
+    const countEl = document.getElementById('vendor-filter-count');
+    if (countEl) countEl.textContent = `${list.length} of ${vendors.length} vendors shown`;
+  }
+
+  function jumpToVendor(vendorId) {
+    closeTicketPanel();
+    switchTab('vendors');
+
+    vendorFilters = { search: '', framework: 'all', soc2: 'all' };
+    document.getElementById('vendor-search').value = '';
+    document.getElementById('vendor-framework-filter').value = 'all';
+    document.getElementById('vendor-soc2-filter').value = 'all';
+    renderVendorTableBody();
+
+    const row = document.querySelector(`tr[data-vendor-id="${vendorId}"]`);
+    if (row) {
+      row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      document.querySelectorAll('tr.row-highlight').forEach(r => r.classList.remove('row-highlight'));
+      row.classList.add('row-highlight');
+    }
+  }
+
+  /* ---------------- Shared: click delegation, escaping ---------------- */
+
+  document.addEventListener('click', e => {
+    const ticketCard = e.target.closest('.ticket-card');
+    if (ticketCard) {
+      const ticket = tickets.find(t => t.ticket_id === ticketCard.dataset.ticketId);
+      if (ticket) openTicketPanel(ticket);
+      return;
+    }
+    const vendorLink = e.target.closest('.vendor-link');
+    if (vendorLink) {
+      jumpToVendor(vendorLink.dataset.vendorId);
+      return;
+    }
+    if (e.target.id === 'panel-close-btn') {
+      closeTicketPanel();
+      return;
+    }
+  });
 
   function escapeHTML(str) {
     const div = document.createElement('div');
