@@ -1,0 +1,1009 @@
+[
+  {
+    "vendor_id": "V-0001",
+    "name": "LinkedIn",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "LinkedIn enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 3-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0002",
+    "name": "Google",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Google enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 7-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0003",
+    "name": "Google",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Google enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 7-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0004",
+    "name": "GitHub",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "GitHub enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0005",
+    "name": "WordPress",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "WordPress enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0006",
+    "name": "Vimeo",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Access to production systems is managed through role-based permissions tied to individual accounts, with the exception of a shared deployment service account used by our infrastructure team for automated releases.",
+        "planted_gap": true,
+        "planted_gap_type": "Shared service account without individual attribution"
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 21-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0007",
+    "name": "X Corp",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "X Corp enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We previously maintained a SOC 2 Type II report; our most recent attestation has lapsed and we are in the process of renewing it with our audit firm.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0008",
+    "name": "Linktree",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Linktree enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We do not currently maintain a formal third-party attestation such as SOC 2, though we follow internal security policies aligned to industry standards.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0009",
+    "name": "Patreon",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Patreon enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 21-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 3-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0010",
+    "name": "Dropbox",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Dropbox enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 3-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0011",
+    "name": "Microsoft",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Microsoft enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 21-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0012",
+    "name": "Shopify",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Shopify enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All production data is encrypted at rest using AES-256. Backup snapshots are stored in the same cloud environment but are not currently covered by the same encryption policy; this is planned for our next infrastructure review cycle.",
+        "planted_gap": true,
+        "planted_gap_type": "Encryption at rest excludes backup environment"
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 3-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0013",
+    "name": "Stripe",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Stripe enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We do not currently maintain a formal third-party attestation such as SOC 2, though we follow internal security policies aligned to industry standards.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0014",
+    "name": "Issuu",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Issuu enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We do not currently maintain a formal third-party attestation such as SOC 2, though we follow internal security policies aligned to industry standards.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 3-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0015",
+    "name": "Canva",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Canva enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We maintain a current SOC 2 Type II report covering the full scope of our production environment, renewed annually with no material exceptions noted in the most recent audit period.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 7-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0016",
+    "name": "Oracle",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Oracle enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We do not currently maintain a formal third-party attestation such as SOC 2, though we follow internal security policies aligned to industry standards.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 7-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0017",
+    "name": "Mailchimp",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Mailchimp enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We previously maintained a SOC 2 Type II report; our most recent attestation has lapsed and we are in the process of renewing it with our audit firm.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0018",
+    "name": "Automattic",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "Automattic enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "Customer-facing traffic is encrypted via TLS 1.2+. Internal service-to-service calls within our private VPC currently rely on network isolation rather than encryption in transit.",
+        "planted_gap": true,
+        "planted_gap_type": "Encryption in transit gap on internal service calls"
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 14-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We do not currently maintain a formal third-party attestation such as SOC 2, though we follow internal security policies aligned to industry standards.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 7-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q10",
+        "answer": "Personal data of EU data subjects is processed and stored within EU-based data centers where feasible; any cross-border transfers rely on Standard Contractual Clauses under GDPR Chapter V.",
+        "planted_gap": false
+      }
+    ]
+  },
+  {
+    "vendor_id": "V-0019",
+    "name": "OpenAI",
+    "responses": [
+      {
+        "question_id": "Q1",
+        "answer": "OpenAI enforces multi-factor authentication for all user accounts accessing production systems, integrated with our centralized identity provider. Access is role-based and reviewed on a quarterly basis.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q2",
+        "answer": "All data at rest is encrypted using AES-256, and data in transit is protected via TLS 1.2 or higher across all customer-facing and internal endpoints.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q3",
+        "answer": "We run continuous automated vulnerability scanning across our environment and remediate critical findings within a defined 10-day SLA.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q4",
+        "answer": "All access and administrative actions are logged centrally and retained for a minimum of 12 months, with automated alerting on anomalous access patterns.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q5",
+        "answer": "We maintain a documented incident response plan with defined roles and a breach notification process aligned to applicable regulatory timelines, including notification within 72 hours of confirmation where required.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q6",
+        "answer": "We do not currently maintain a formal third-party attestation such as SOC 2, though we follow internal security policies aligned to industry standards.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q7",
+        "answer": "Data is retained according to a documented 5-year retention schedule and securely disposed of using industry-standard destruction methods upon expiration.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q8",
+        "answer": "All employees complete mandatory security awareness training upon hire and annually thereafter, covering phishing, data handling, and acceptable use policies.",
+        "planted_gap": false
+      },
+      {
+        "question_id": "Q9",
+        "answer": "Our infrastructure is hosted in cloud-provider-managed data centers with physical access controls including badge access, biometric verification, and 24/7 monitoring; we do not operate our own physical data center facilities.",
+        "planted_gap": false
+      }
+    ]
+  }
+]
