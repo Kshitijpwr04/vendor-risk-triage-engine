@@ -1,0 +1,10 @@
+{
+  "description": "Rules for which frameworks apply to a given vendor. NIST always applies as the baseline assessment methodology. HIPAA, PCI-DSS, and GDPR are added conditionally based on vendor profile flags.",
+  "rules": [
+    {"framework": "NIST", "condition": "always"},
+    {"framework": "HIPAA", "condition": "vendor.handles_phi == true"},
+    {"framework": "PCI-DSS", "condition": "vendor.handles_payment_data == true"},
+    {"framework": "GDPR", "condition": "vendor.handles_eu_personal_data == true"}
+  ],
+  "vendor_profile_flags_needed": ["handles_phi", "handles_payment_data", "handles_eu_personal_data"]
+}

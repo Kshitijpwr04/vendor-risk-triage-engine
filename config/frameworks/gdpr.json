@@ -1,0 +1,14 @@
+{
+  "framework": "GDPR",
+  "full_name": "General Data Protection Regulation",
+  "controls": [
+    {"id": "GDPR-Art5", "title": "Principles Relating to Processing", "note": "Data minimization, storage limitation"},
+    {"id": "GDPR-Art25", "title": "Data Protection by Design and by Default"},
+    {"id": "GDPR-Art28", "title": "Processor Obligations", "note": "DPA / vendor contractual requirements"},
+    {"id": "GDPR-Art30", "title": "Records of Processing Activities"},
+    {"id": "GDPR-Art32", "title": "Security of Processing", "note": "Encryption, confidentiality, integrity, resilience"},
+    {"id": "GDPR-Art33", "title": "Notification of a Personal Data Breach to Supervisory Authority"},
+    {"id": "GDPR-Art34", "title": "Communication of a Breach to the Data Subject"},
+    {"id": "GDPR-Art44", "title": "General Principle for International Transfers"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "framework": "NIST",
+  "full_name": "NIST SP 800-53r5",
+  "controls": [
+    {"id": "AC-2", "title": "Account Management"},
+    {"id": "IA-2", "title": "Identification and Authentication", "note": "MFA for privileged/regular accounts"},
+    {"id": "SC-8", "title": "Transmission Confidentiality and Integrity"},
+    {"id": "SC-28", "title": "Protection of Information at Rest"},
+    {"id": "SI-2", "title": "Flaw Remediation", "note": "Patch management"},
+    {"id": "AU-2", "title": "Event Logging"},
+    {"id": "AU-6", "title": "Audit Record Review, Analysis, and Reporting"},
+    {"id": "IR-4", "title": "Incident Handling"},
+    {"id": "CA-2", "title": "Control Assessments", "note": "Covers SOC 2 / third-party attestation reliance"},
+    {"id": "AT-2", "title": "Literacy Training and Awareness"},
+    {"id": "MP-6", "title": "Media Sanitization", "note": "Secure data disposal"},
+    {"id": "PE-3", "title": "Physical Access Control"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "framework": "HIPAA",
+  "full_name": "HIPAA Security Rule",
+  "controls": [
+    {"id": "HIPAA-164.308(a)(1)", "title": "Security Management Process", "note": "Risk analysis and risk management"},
+    {"id": "HIPAA-164.308(a)(3)", "title": "Workforce Security", "note": "Access authorization and clearance"},
+    {"id": "HIPAA-164.308(a)(4)", "title": "Information Access Management", "note": "Access to ePHI"},
+    {"id": "HIPAA-164.308(a)(5)", "title": "Security Awareness and Training", "note": "Workforce training program"},
+    {"id": "HIPAA-164.308(a)(6)", "title": "Security Incident Procedures", "note": "Incident response and reporting"},
+    {"id": "HIPAA-164.308(b)", "title": "Business Associate Contracts", "note": "BAA obligations"},
+    {"id": "HIPAA-164.310(a)", "title": "Facility Access Controls", "note": "Physical safeguards"},
+    {"id": "HIPAA-164.310(d)", "title": "Device and Media Controls", "note": "Disposal and reuse of media"},
+    {"id": "HIPAA-164.312(a)(2)(iv)", "title": "Encryption and Decryption", "note": "ePHI encryption at rest"},
+    {"id": "HIPAA-164.312(b)", "title": "Audit Controls", "note": "Logging and monitoring"},
+    {"id": "HIPAA-164.312(d)", "title": "Person or Entity Authentication", "note": "Access authentication, MFA"},
+    {"id": "HIPAA-164.312(e)", "title": "Transmission Security", "note": "ePHI encryption in transit"}
+  ]
+}

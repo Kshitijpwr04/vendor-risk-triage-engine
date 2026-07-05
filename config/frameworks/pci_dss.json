@@ -1,0 +1,15 @@
+{
+  "framework": "PCI-DSS",
+  "full_name": "PCI-DSS v4.0",
+  "controls": [
+    {"id": "PCI-Req1", "title": "Install and Maintain Network Security Controls"},
+    {"id": "PCI-Req3", "title": "Protect Stored Account Data", "note": "Encryption at rest"},
+    {"id": "PCI-Req4", "title": "Protect Cardholder Data with Strong Cryptography During Transmission"},
+    {"id": "PCI-Req6", "title": "Develop and Maintain Secure Systems and Software", "note": "Patch management"},
+    {"id": "PCI-Req7", "title": "Restrict Access to System Components and Cardholder Data"},
+    {"id": "PCI-Req8", "title": "Identify Users and Authenticate Access", "note": "MFA requirement"},
+    {"id": "PCI-Req9", "title": "Restrict Physical Access to Cardholder Data"},
+    {"id": "PCI-Req10", "title": "Log and Monitor All Access to System Components and Cardholder Data"},
+    {"id": "PCI-Req12", "title": "Support Information Security with Organizational Policies and Programs", "note": "Incident response, training, service provider management"}
+  ]
+}

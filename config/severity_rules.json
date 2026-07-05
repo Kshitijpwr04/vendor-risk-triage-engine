@@ -1,0 +1,22 @@
+{
+  "description": "Deterministic severity assignment. AI identifies which control area a questionnaire response fails; this config determines the resulting ticket severity. AI does not assign severity directly.",
+  "part_a_control_area_weight": {
+    "critical": ["Q1", "Q2", "Q5"],
+    "high": ["Q3", "Q4", "Q10"],
+    "medium": ["Q6", "Q7"],
+    "low": ["Q8", "Q9"]
+  },
+  "part_b_vendor_context_escalation": {
+    "rule": "If vendor.handles_phi or vendor.handles_payment_data or vendor.handles_eu_personal_data is true AND control_area_weight is 'critical' or 'high', escalate one level if not already critical.",
+    "example": "A 'high' weighted gap on a HIPAA-relevant vendor escalates to 'critical'."
+  },
+  "part_c_real_world_signal_bump": {
+    "rule": "If vendor matched a real HHS OCR breach record or GDPR Enforcement Tracker fine, escalate severity by one level regardless of parts A/B, capped at 'critical'."
+  },
+  "severity_to_sla_days": {
+    "critical": 14,
+    "high": 30,
+    "medium": 60,
+    "low": 90
+  }
+}

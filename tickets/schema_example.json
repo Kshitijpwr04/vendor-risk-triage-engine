@@ -1,0 +1,27 @@
+{
+  "ticket_id": "TCK-2026-0001",
+  "vendor_id": "V-0042",
+  "vendor_name": "example vendor name",
+  "frameworks_affected": ["HIPAA", "NIST"],
+  "control_area": "Encryption (HIPAA-164.312(e), SC-8)",
+  "question_id": "Q2",
+  "finding_summary": "AI-drafted plain language description of the gap",
+  "severity": "critical",
+  "severity_basis": "control weight: critical + HIPAA-relevant vendor + no prior breach match",
+  "suggested_remediation": "AI-drafted first-pass suggestion, reviewed by analyst before acting",
+  "sla_due_days": 14,
+  "created_date": "2026-07-05",
+  "status": "open",
+  "status_lifecycle": [
+    "open",
+    "evidence_requested",
+    "evidence_received",
+    "under_review",
+    "remediation_plan_agreed",
+    "remediation_in_progress",
+    "verified_closed",
+    "risk_accepted"
+  ],
+  "reviewed_by_human": false,
+  "analyst_notes": ""
+}
