@@ -14,7 +14,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -26,7 +26,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to Vimeo's security contact for Access Control & Authentication; asked for documentation addressing: Response for Q1 contains hedging/exception language indicating an incomplete or gapped control (matched: \"with the exception of\")."
+      },
+      {
+        "date": "2026-07-10",
+        "note": "Vimeo committed to the following fix: Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0002",
@@ -73,7 +83,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -85,7 +95,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to Linktree's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Following up with Linktree as the 60-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0004",
@@ -133,7 +153,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -145,7 +165,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Stripe covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Stripe acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0006",
@@ -191,7 +221,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -203,7 +233,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Oracle covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Oracle committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0008",
@@ -220,7 +260,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -232,7 +272,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to Mailchimp's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Mailchimp acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0009",
@@ -280,7 +330,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -292,7 +342,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Automattic regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted Automattic's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0011",
@@ -367,7 +427,7 @@
     "suggested_remediation": "Document and commit to a formal vulnerability remediation SLA tied to severity.",
     "sla_due_days": 30,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -379,7 +439,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Salesforce regarding Vulnerability Management."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Salesforce committed to the following fix: Document and commit to a formal vulnerability remediation SLA tied to severity. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Salesforce confirmed remediation work has started on: Document and commit to a formal vulnerability remediation SLA tied to severity. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0014",
@@ -428,7 +502,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -440,7 +514,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with ZecData Technology regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from ZecData Technology; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0016",
@@ -546,7 +630,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -558,7 +642,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Zoho's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Zoho committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-20",
+        "note": "Zoho reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0020",
@@ -604,7 +702,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -616,7 +714,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to Notion's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "No response received yet from Notion; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0022",
@@ -662,7 +770,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -674,7 +782,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Feedly regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted Feedly's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Feedly confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0024",
@@ -691,7 +813,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -703,7 +825,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Magneto Empleos covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Magneto Empleos committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "Magneto Empleos reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0025",
@@ -721,7 +857,7 @@
     "suggested_remediation": "Formalize secure data disposal with verifiable destruction certificates from the retention/disposal vendor.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -733,7 +869,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Hootsuite covering Data Retention & Disposal to substantiate remediation of the flagged gap (Response for Q7 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\", \"not currently obtain\").)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted Hootsuite's remediation proposal: Formalize secure data disposal with verifiable destruction certificates from the retention/disposal vendor."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Hootsuite confirmed remediation work has started on: Formalize secure data disposal with verifiable destruction certificates from the retention/disposal vendor. Follow-up evidence requested to verify completion."
+      },
+      {
+        "date": "2026-07-25",
+        "note": "Hootsuite's remediation confirmed via submitted evidence. Reviewed, verified, and closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0026",
@@ -808,7 +962,7 @@
     "suggested_remediation": "Add role-specific security training for personnel with elevated production access.",
     "sla_due_days": 90,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -820,7 +974,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to Airtable's security contact for Security Awareness Training; asked for documentation addressing: Response for Q8 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\")."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "No response received yet from Airtable; tracking against the 90-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0029",
@@ -838,7 +1002,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -850,7 +1014,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to WooCommerce's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from WooCommerce; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0030",
@@ -896,7 +1070,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -908,7 +1082,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Twilio covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from Twilio; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0032",
@@ -925,7 +1109,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -937,7 +1121,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Asana regarding Access Control & Authentication."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Asana acknowledged the request; formal response still pending against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0033",
@@ -983,7 +1177,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -995,7 +1189,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Iubenda regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-10",
+        "note": "Iubenda proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Iubenda confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Verification evidence received from Iubenda confirming remediation of: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation. Ticket closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0035",
@@ -1013,7 +1225,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1025,7 +1237,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to XING's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "XING committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0036",
@@ -1042,7 +1264,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1054,7 +1276,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Constant Contact covering Access Control & Authentication to substantiate remediation of the flagged gap (Response for Q1 contains hedging/exception language indicating an incomplete or gapped control (matched: \"with the exception of\").)"
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Following up with Constant Contact as the 14-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0037",
@@ -1216,7 +1448,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1228,7 +1460,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Relative Wave covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Relative Wave proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "Relative Wave confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0043",
@@ -1391,7 +1637,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1403,7 +1649,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to VirusTotal's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted VirusTotal's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0049",
@@ -1449,7 +1705,7 @@
     "suggested_remediation": "Document and commit to a formal vulnerability remediation SLA tied to severity.",
     "sla_due_days": 30,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1461,7 +1717,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with LastPass regarding Vulnerability Management."
+      },
+      {
+        "date": "2026-07-10",
+        "note": "Following up with LastPass as the 30-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0051",
@@ -1478,7 +1744,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1490,7 +1756,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Besbris IT Solutions regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Following up with Besbris IT Solutions as the 60-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0052",
@@ -1508,7 +1784,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1520,7 +1796,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Buy Me a Coffee's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Buy Me a Coffee committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0053",
@@ -1654,7 +1940,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1666,7 +1952,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Requested evidence from Nowhere covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-16",
+        "note": "No response received yet from Nowhere; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0058",
@@ -1974,7 +2270,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -1986,7 +2282,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to Spreaker's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-10",
+        "note": "No response received yet from Spreaker; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0069",
@@ -2003,7 +2309,7 @@
     "suggested_remediation": "Add role-specific security training for personnel with elevated production access.",
     "sla_due_days": 90,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2015,7 +2321,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Spreaker covering Security Awareness Training to substantiate remediation of the flagged gap (Response for Q8 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\").)"
+      },
+      {
+        "date": "2026-07-17",
+        "note": "No response received yet from Spreaker; tracking against the 90-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0070",
@@ -2033,7 +2349,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2045,7 +2361,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Flipsnack covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Flipsnack committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0071",
@@ -2152,7 +2478,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2164,7 +2490,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with AMP - Accelerated Mobile Pages regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "AMP - Accelerated Mobile Pages committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0075",
@@ -2212,7 +2548,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2224,7 +2560,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from QSPainRelief covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "QSPainRelief committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-20",
+        "note": "Implementation underway per QSPainRelief's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0077",
@@ -2241,7 +2591,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2253,7 +2603,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with Avast regarding Access Control & Authentication."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Following up with Avast as the 14-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0078",
@@ -2328,7 +2688,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2340,7 +2700,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to ProgeSOFT's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "ProgeSOFT committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0081",
@@ -2357,7 +2727,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "risk_accepted",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2369,7 +2739,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Requested evidence from AgriMetSoft covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "AgriMetSoft unable to remediate within the 60-day SLA, citing legacy system dependencies preventing a near-term fix."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Residual risk formally accepted for this medium-severity Third-Party Attestation gap; documented and signed off."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0082",
@@ -2386,7 +2770,7 @@
     "suggested_remediation": "Extend encryption-at-rest and in-transit coverage to all environments, including backups and internal service-to-service traffic.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2398,7 +2782,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with Intrepid Geophysics regarding Encryption."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Intrepid Geophysics acknowledged the request; formal response still pending against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0083",
@@ -2474,7 +2868,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2486,7 +2880,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Udacity regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Udacity acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0086",
@@ -2533,7 +2937,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2545,7 +2949,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from LP Gestion et Assainissement Liquide du Milieu Urbain covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Following up with LP Gestion et Assainissement Liquide du Milieu Urbain as the 60-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0088",
@@ -2563,7 +2977,7 @@
     "suggested_remediation": "Document and commit to a formal vulnerability remediation SLA tied to severity.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2575,7 +2989,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Ticket Tailor covering Vulnerability Management to substantiate remediation of the flagged gap (Response for Q3 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\").)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Ticket Tailor acknowledged the request; formal response still pending against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0089",
@@ -2768,7 +3192,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2780,7 +3204,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to Unity's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Unity committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-18",
+        "note": "Unity reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0096",
@@ -2798,7 +3236,7 @@
     "suggested_remediation": "Align breach notification timelines to the shortest applicable regulatory requirement and track the regulator-notification clock distinctly.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -2810,7 +3248,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Calm's security contact for Incident Response; asked for documentation addressing: Stated breach notification timeline of 10 business days exceeds the commonly-referenced 72-hour (3 business day) regulatory notification expectation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Calm acknowledged the request; formal response still pending against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0097",
@@ -3003,7 +3451,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3015,7 +3463,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Fotor regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Fotor proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0104",
@@ -3032,7 +3490,7 @@
     "suggested_remediation": "Formalize secure data disposal with verifiable destruction certificates from the retention/disposal vendor.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3044,7 +3502,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Yoast covering Data Retention & Disposal to substantiate remediation of the flagged gap (Response for Q7 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\", \"not currently obtain\").)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted Yoast's remediation proposal: Formalize secure data disposal with verifiable destruction certificates from the retention/disposal vendor."
+      },
+      {
+        "date": "2026-07-20",
+        "note": "Implementation underway per Yoast's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0105",
@@ -3090,7 +3562,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3102,7 +3574,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to New Relic's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "New Relic committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0107",
@@ -3119,7 +3601,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3131,7 +3613,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Mordus d'Entreprendre regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Mordus d'Entreprendre proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "Mordus d'Entreprendre reports the fix is in progress. Follow-up evidence requested before closure."
+      },
+      {
+        "date": "2026-07-24",
+        "note": "Mordus d'Entreprendre's remediation confirmed via submitted evidence. Reviewed, verified, and closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0108",
@@ -3149,7 +3649,7 @@
     "suggested_remediation": "Add role-specific security training for personnel with elevated production access.",
     "sla_due_days": 90,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3161,7 +3661,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Payscale regarding Security Awareness Training."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Payscale proposed a remediation plan: Add role-specific security training for personnel with elevated production access. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-18",
+        "note": "Implementation underway per Payscale's accepted plan. Requested interim evidence of progress."
+      },
+      {
+        "date": "2026-07-26",
+        "note": "Payscale's remediation confirmed via submitted evidence. Reviewed, verified, and closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0109",
@@ -3178,7 +3696,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3190,7 +3708,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with Okta regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Okta committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0110",
@@ -3236,7 +3764,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3248,7 +3776,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to Noun Project's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Noun Project committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0112",
@@ -3294,7 +3832,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3306,7 +3844,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Bitdefender's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Bitdefender acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0114",
@@ -3411,7 +3959,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3423,7 +3971,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to Quizlet's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted Quizlet's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Quizlet confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      },
+      {
+        "date": "2026-07-21",
+        "note": "Quizlet's remediation confirmed via submitted evidence. Reviewed, verified, and closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0118",
@@ -3441,7 +4007,7 @@
     "suggested_remediation": "Extend encryption-at-rest and in-transit coverage to all environments, including backups and internal service-to-service traffic.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3453,7 +4019,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Headspace covering Encryption to substantiate remediation of the flagged gap (Response for Q2 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\", \"planned for\").)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "No response received yet from Headspace; tracking against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0119",
@@ -3586,7 +4162,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3598,7 +4174,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with ProQuest regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "ProQuest committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0124",
@@ -3615,7 +4201,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3627,7 +4213,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Instapaper covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted Instapaper's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "Instapaper confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0125",
@@ -3644,7 +4244,7 @@
     "suggested_remediation": "Document and commit to a formal vulnerability remediation SLA tied to severity.",
     "sla_due_days": 30,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3656,7 +4256,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Smartsheet's security contact for Vulnerability Management; asked for documentation addressing: Response for Q3 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\")."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Following up with Smartsheet as the 30-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0126",
@@ -3702,7 +4312,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3714,7 +4324,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from AppsFlyer covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted AppsFlyer's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0128",
@@ -3789,7 +4409,7 @@
     "suggested_remediation": "Implement active monitoring and alerting on top of existing logging to enable timely incident detection.",
     "sla_due_days": 30,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3801,7 +4421,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from WinZip International covering Logging & Monitoring to substantiate remediation of the flagged gap (Response for Q4 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not yet\", \"roadmap\", \"ad hoc basis\").)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Following up with WinZip International as the 30-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0131",
@@ -3818,7 +4448,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3830,7 +4460,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with WinZip International regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "WinZip International acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0132",
@@ -3876,7 +4516,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3888,7 +4528,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with F5 Networks regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "F5 Networks acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0134",
@@ -3905,7 +4555,7 @@
     "suggested_remediation": "Align breach notification timelines to the shortest applicable regulatory requirement and track the regulator-notification clock distinctly.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3917,7 +4567,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Digital Inspiration covering Incident Response to substantiate remediation of the flagged gap (Stated breach notification timeline of 10 business days exceeds the commonly-referenced 72-hour (3 business day) regulatory notification expectation.)"
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Digital Inspiration proposed a remediation plan: Align breach notification timelines to the shortest applicable regulatory requirement and track the regulator-notification clock distinctly. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0135",
@@ -3934,7 +4594,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -3946,7 +4606,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with Venngage regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "No response received yet from Venngage; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0136",
@@ -3993,7 +4663,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4005,7 +4675,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with PyPI - Python Package Index regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "PyPI - Python Package Index proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "PyPI - Python Package Index reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0138",
@@ -4111,7 +4795,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4123,7 +4807,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to FreshBooks's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "FreshBooks proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "FreshBooks confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0142",
@@ -4227,7 +4925,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4239,7 +4937,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with Proton regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Received and accepted Proton's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-25",
+        "note": "Proton reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0146",
@@ -4256,7 +4968,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4268,7 +4980,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to TeamViewer's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Received and accepted TeamViewer's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-22",
+        "note": "Implementation underway per TeamViewer's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0147",
@@ -4315,7 +5041,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4327,7 +5053,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Intuit covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from Intuit; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0149",
@@ -4464,7 +5200,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4476,7 +5212,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Sage covering Access Control & Authentication to substantiate remediation of the flagged gap (Response for Q1 contains hedging/exception language indicating an incomplete or gapped control (matched: \"with the exception of\").)"
+      },
+      {
+        "date": "2026-07-16",
+        "note": "No response received yet from Sage; tracking against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0154",
@@ -4493,7 +5239,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4505,7 +5251,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to McAfee's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "No response received yet from McAfee; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0155",
@@ -4580,7 +5336,7 @@
     "suggested_remediation": "Extend encryption-at-rest and in-transit coverage to all environments, including backups and internal service-to-service traffic.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "risk_accepted",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4592,7 +5348,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Akismet regarding Encryption."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Akismet confirmed remediation is not feasible within the SLA window due to contractual limitations with an upstream subcontractor."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Residual risk formally accepted for this critical-severity Encryption gap; documented and signed off."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0158",
@@ -4609,7 +5379,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4621,7 +5391,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Crowdcast covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Crowdcast acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0159",
@@ -4754,7 +5534,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4766,7 +5546,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with MailerLite regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "MailerLite committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-25",
+        "note": "MailerLite reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0164",
@@ -4783,7 +5577,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4795,7 +5589,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Lucidchart covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Lucidchart proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0165",
@@ -4931,7 +5735,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -4943,7 +5747,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to DocuSign's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "DocuSign proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0170",
@@ -5018,7 +5832,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5030,7 +5844,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with PortSwigger regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from PortSwigger; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0173",
@@ -5076,7 +5900,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5088,7 +5912,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Sentry covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Following up with Sentry as the 60-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0175",
@@ -5192,7 +6026,7 @@
     "suggested_remediation": "Formalize secure data disposal with verifiable destruction certificates from the retention/disposal vendor.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5204,7 +6038,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Cloudinary's security contact for Data Retention & Disposal; asked for documentation addressing: Response for Q7 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\", \"not currently obtain\")."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "No response received yet from Cloudinary; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0179",
@@ -5279,7 +6123,7 @@
     "suggested_remediation": "Add role-specific security training for personnel with elevated production access.",
     "sla_due_days": 90,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5291,7 +6135,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Leaflet's security contact for Security Awareness Training; asked for documentation addressing: Response for Q8 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\")."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Leaflet proposed a remediation plan: Add role-specific security training for personnel with elevated production access. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Implementation underway per Leaflet's accepted plan. Requested interim evidence of progress."
+      },
+      {
+        "date": "2026-07-23",
+        "note": "Leaflet's remediation confirmed via submitted evidence. Reviewed, verified, and closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0182",
@@ -5308,7 +6170,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5320,7 +6182,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Chartbeat covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-10",
+        "note": "Received and accepted Chartbeat's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Chartbeat reports the fix is in progress. Follow-up evidence requested before closure."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "Verification evidence received from Chartbeat confirming remediation of: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation. Ticket closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0183",
@@ -5542,7 +6422,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5554,7 +6434,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to OnlyOffice's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Received and accepted OnlyOffice's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0191",
@@ -5629,7 +6519,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5641,7 +6531,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Backbone regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Received and accepted Backbone's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-21",
+        "note": "Backbone reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0194",
@@ -5775,7 +6679,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -5787,7 +6691,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with Calam\u00e9o regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Received and accepted Calam\u00e9o's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0199",
@@ -6009,7 +6923,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6021,7 +6935,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to Quick Sprout's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-10",
+        "note": "Quick Sprout committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0207",
@@ -6155,7 +7079,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6167,7 +7091,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Smallpdf covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Smallpdf committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Smallpdf confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0212",
@@ -6184,7 +7122,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6196,7 +7134,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Monday's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Monday proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0213",
@@ -6446,7 +7394,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6458,7 +7406,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Next.js's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "Next.js acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0222",
@@ -6506,7 +7464,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6518,7 +7476,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Later regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted Later's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-21",
+        "note": "Implementation underway per Later's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0224",
@@ -6535,7 +7507,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6547,7 +7519,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with DataCamp regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "DataCamp proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-20",
+        "note": "DataCamp reports the fix is in progress. Follow-up evidence requested before closure."
+      },
+      {
+        "date": "2026-07-27",
+        "note": "Verification evidence received from DataCamp confirming remediation of: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation. Ticket closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0225",
@@ -6565,7 +7555,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6577,7 +7567,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to Workday's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Received and accepted Workday's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0226",
@@ -6594,7 +7594,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6606,7 +7606,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Opened an evidence request with Windy regarding Access Control & Authentication."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Received and accepted Windy's remediation proposal: Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution."
+      },
+      {
+        "date": "2026-07-20",
+        "note": "Windy reports the fix is in progress. Follow-up evidence requested before closure."
+      },
+      {
+        "date": "2026-07-23",
+        "note": "Windy provided evidence confirming the fix was implemented. Reviewed and verified -- closing ticket."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0227",
@@ -6623,7 +7641,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6635,7 +7653,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to Windy's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from Windy; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0228",
@@ -6652,7 +7680,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6664,7 +7692,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Renderforest regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Renderforest proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0229",
@@ -6768,7 +7806,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6780,7 +7818,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Requested evidence from MongoDB covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted MongoDB's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0233",
@@ -6827,7 +7875,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6839,7 +7887,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Demand Sage covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Demand Sage proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0235",
@@ -6914,7 +7972,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6926,7 +7984,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to SonicWall's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted SonicWall's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-18",
+        "note": "Implementation underway per SonicWall's accepted plan. Requested interim evidence of progress."
+      },
+      {
+        "date": "2026-07-26",
+        "note": "SonicWall's remediation confirmed via submitted evidence. Reviewed, verified, and closed."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0238",
@@ -6943,7 +8019,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -6955,7 +8031,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Sent an evidence request to Ghost's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "No response received yet from Ghost; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0239",
@@ -7002,7 +8088,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7014,7 +8100,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Sent an evidence request to Telegram's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Telegram committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-18",
+        "note": "Telegram confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0241",
@@ -7061,7 +8161,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7073,7 +8173,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Klaviyo regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Klaviyo acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0243",
@@ -7208,7 +8318,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7220,7 +8330,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Requested evidence from Q1 Labs covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Q1 Labs proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0248",
@@ -7237,7 +8357,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7249,7 +8369,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Dialpad covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Dialpad proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0249",
@@ -7498,7 +8628,7 @@
     "suggested_remediation": "Add role-specific security training for personnel with elevated production access.",
     "sla_due_days": 90,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7510,7 +8640,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Wolfram regarding Security Awareness Training."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Wolfram acknowledged the request; formal response still pending against the 90-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0258",
@@ -7527,7 +8667,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7539,7 +8679,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to PicMonkey's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "PicMonkey proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      },
+      {
+        "date": "2026-07-20",
+        "note": "Implementation underway per PicMonkey's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0259",
@@ -7585,7 +8739,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7597,7 +8751,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Midjourney's security contact for Access Control & Authentication; asked for documentation addressing: Response for Q1 contains hedging/exception language indicating an incomplete or gapped control (matched: \"predating\", \"still being transitioned\")."
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Midjourney committed to the following fix: Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0261",
@@ -7673,7 +8837,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7685,7 +8849,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Kahoot!'s security contact for Access Control & Authentication; asked for documentation addressing: Response for Q1 contains hedging/exception language indicating an incomplete or gapped control (matched: \"with the exception of\")."
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from Kahoot!; tracking against the 14-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0264",
@@ -7731,7 +8905,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7743,7 +8917,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to Discourse's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Discourse committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-23",
+        "note": "Discourse reports the fix is in progress. Follow-up evidence requested before closure."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0266",
@@ -7818,7 +9006,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -7830,7 +9018,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with Meltwater regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Meltwater proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0269",
@@ -8021,7 +9219,7 @@
     "suggested_remediation": "Document and commit to a formal vulnerability remediation SLA tied to severity.",
     "sla_due_days": 30,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8033,7 +9231,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from 37signals covering Vulnerability Management to substantiate remediation of the flagged gap (Response for Q3 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\").)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "37signals proposed a remediation plan: Document and commit to a formal vulnerability remediation SLA tied to severity. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0276",
@@ -8137,7 +9345,7 @@
     "suggested_remediation": "Implement active monitoring and alerting on top of existing logging to enable timely incident detection.",
     "sla_due_days": 30,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8149,7 +9357,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Opened an evidence request with Intense Debate regarding Logging & Monitoring."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted Intense Debate's remediation proposal: Implement active monitoring and alerting on top of existing logging to enable timely incident detection."
+      },
+      {
+        "date": "2026-07-18",
+        "note": "Implementation underway per Intense Debate's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0280",
@@ -8195,7 +9417,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8207,7 +9429,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from Figshare covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "No response received yet from Figshare; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0282",
@@ -8254,7 +9486,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8266,7 +9498,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Intercom covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Intercom acknowledged the request; formal response still pending against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0284",
@@ -8283,7 +9525,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8295,7 +9537,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Dynatrace covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-15",
+        "note": "No response received yet from Dynatrace; tracking against the 60-day SLA."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0285",
@@ -8370,7 +9622,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8382,7 +9634,25 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Balsamiq covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Received and accepted Balsamiq's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-21",
+        "note": "Balsamiq reports the fix is in progress. Follow-up evidence requested before closure."
+      },
+      {
+        "date": "2026-07-27",
+        "note": "Balsamiq provided evidence confirming the fix was implemented. Reviewed and verified -- closing ticket."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0288",
@@ -8428,7 +9698,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8440,7 +9710,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Requested evidence from MAMP covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Following up with MAMP as the 60-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0290",
@@ -8603,7 +9883,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8615,7 +9895,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from DocSend covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-13",
+        "note": "DocSend proposed a remediation plan: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan reviewed and accepted."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0296",
@@ -8719,7 +10009,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "under_review",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8731,7 +10021,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-09",
+        "note": "Opened an evidence request with AdRoll regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Following up with AdRoll as the 60-day SLA window progresses."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0300",
@@ -8778,7 +10078,7 @@
     "suggested_remediation": "Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8790,7 +10090,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Sent an evidence request to Memrise's security contact for Access Control & Authentication; asked for documentation addressing: Response for Q1 contains hedging/exception language indicating an incomplete or gapped control (matched: \"with the exception of\")."
+      },
+      {
+        "date": "2026-07-16",
+        "note": "Received and accepted Memrise's remediation proposal: Enforce MFA across all privileged/administrative accounts and eliminate shared accounts without individual attribution."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0302",
@@ -8924,7 +10234,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8936,7 +10246,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Requested evidence from LangChain covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Received and accepted LangChain's remediation proposal: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments."
+      },
+      {
+        "date": "2026-07-21",
+        "note": "Implementation underway per LangChain's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0307",
@@ -8982,7 +10306,7 @@
     "suggested_remediation": "Extend encryption-at-rest and in-transit coverage to all environments, including backups and internal service-to-service traffic.",
     "sla_due_days": 14,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -8994,7 +10318,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-10",
+        "note": "Requested evidence from Grafana Labs covering Encryption to substantiate remediation of the flagged gap (Response for Q2 contains hedging/exception language indicating an incomplete or gapped control (matched: \"currently rely on network isolation\").)"
+      },
+      {
+        "date": "2026-07-15",
+        "note": "Received and accepted Grafana Labs's remediation proposal: Extend encryption-at-rest and in-transit coverage to all environments, including backups and internal service-to-service traffic."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0309",
@@ -9011,7 +10345,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_plan_agreed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -9023,7 +10357,17 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Requested evidence from Grafana Labs covering Third-Party Attestation to substantiate remediation of the flagged gap (Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation.)"
+      },
+      {
+        "date": "2026-07-11",
+        "note": "Grafana Labs committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0310",
@@ -9040,7 +10384,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "remediation_in_progress",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -9052,7 +10396,21 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-08",
+        "note": "Sent an evidence request to Claris's security contact for Third-Party Attestation; asked for documentation addressing: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"not currently\"). Vendor's SOC 2 status is 'no_report', indicating no current valid third-party attestation."
+      },
+      {
+        "date": "2026-07-12",
+        "note": "Claris committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-19",
+        "note": "Implementation underway per Claris's accepted plan. Requested interim evidence of progress."
+      }
+    ]
   },
   {
     "ticket_id": "TCK-2026-0311",
@@ -9069,7 +10427,7 @@
     "suggested_remediation": "Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments.",
     "sla_due_days": 60,
     "created_date": "2026-07-05",
-    "status": "open",
+    "status": "verified_closed",
     "status_lifecycle": [
       "open",
       "evidence_requested",
@@ -9081,6 +10439,24 @@
       "risk_accepted"
     ],
     "reviewed_by_human": false,
-    "analyst_notes": ""
+    "analyst_notes": "",
+    "resolution_log": [
+      {
+        "date": "2026-07-07",
+        "note": "Opened an evidence request with Amplitude regarding Third-Party Attestation."
+      },
+      {
+        "date": "2026-07-14",
+        "note": "Amplitude committed to the following fix: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Plan accepted, target date set."
+      },
+      {
+        "date": "2026-07-17",
+        "note": "Amplitude confirmed remediation work has started on: Obtain or renew a current SOC 2 Type II (or equivalent) attestation covering all in-scope production and DR environments. Follow-up evidence requested to verify completion."
+      },
+      {
+        "date": "2026-07-24",
+        "note": "Verification evidence received from Amplitude confirming remediation of: Response for Q6 contains hedging/exception language indicating an incomplete or gapped control (matched: \"has lapsed\"). Vendor's SOC 2 status is 'expired', indicating no current valid third-party attestation. Ticket closed."
+      }
+    ]
   }
 ]

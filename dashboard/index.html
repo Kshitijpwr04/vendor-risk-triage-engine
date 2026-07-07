@@ -4,6 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Vendor Risk Triage — Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
 <style>
   :root {
     --bg: #0b0e14;
@@ -12,7 +15,7 @@
     --text: #e6e9ef;
     --text-dim: #8b93a3;
     --text-faint: #5c6373;
-    --accent: #4d8dff;
+    --accent: #ffffff;
 
     --sev-critical: #e5484d;
     --sev-high: #f0a341;
@@ -26,13 +29,13 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: "Courier Prime", "Courier New", monospace;
     -webkit-font-smoothing: antialiased;
   }
 
   /* --- Hero header --- */
   header.hero {
-    padding: 56px 32px 0;
+    padding: 56px 40px 0;
     text-align: center;
     border-bottom: 1px solid var(--panel-border);
   }
@@ -53,20 +56,18 @@
   }
 
   .hero-methodology {
-    max-width: 760px;
-    margin: 0 auto;
     padding-bottom: 32px;
     text-align: left;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+    column-width: 340px;
+    column-gap: 40px;
   }
 
   .hero-methodology p {
-    margin: 0;
+    margin: 0 0 16px;
     font-size: 14.5px;
     line-height: 1.65;
     color: var(--text-dim);
+    break-inside: avoid;
   }
 
   .hero-methodology strong {
@@ -126,8 +127,8 @@
   .tab-btn.active {
     background: var(--accent);
     border-color: var(--accent);
-    color: #fff;
-    box-shadow: 0 6px 18px rgba(77, 141, 255, 0.32);
+    color: var(--bg);
+    box-shadow: 0 6px 18px rgba(255, 255, 255, 0.18);
   }
 
   main {
@@ -184,7 +185,7 @@
   .batch-chip.selected {
     background: var(--accent);
     border-color: var(--accent);
-    color: #fff;
+    color: var(--bg);
   }
 
   /* --- Metric cards --- */
@@ -284,8 +285,8 @@
     line-height: 1;
   }
 
-  .detector-stat.known .big { color: #5fd39d; }
-  .detector-stat.holdout .big { color: #f0a341; }
+  .detector-stat.known .big { color: var(--text); }
+  .detector-stat.holdout .big { color: var(--text-dim); }
 
   .detector-stat .small {
     margin-top: 8px;
@@ -436,7 +437,7 @@
     font-size: 14px;
   }
 
-  .error { color: var(--sev-critical); }
+  .error { color: var(--text); font-weight: 700; }
 
   /* --- Vendors table --- */
   .vendor-table-wrap {
@@ -480,11 +481,11 @@
     background: #171c26;
   }
 
-  .signal-yes { color: var(--sev-high); font-weight: 600; }
+  .signal-yes { color: var(--text); font-weight: 700; }
   .signal-no { color: var(--text-faint); }
 
   tr.row-highlight {
-    background: rgba(77, 141, 255, 0.16) !important;
+    background: rgba(255, 255, 255, 0.12) !important;
     outline: 1px solid var(--accent);
   }
 
@@ -584,6 +585,37 @@
     font-weight: 700;
     padding: 2px 10px;
     border-radius: 999px;
+  }
+
+  .resolution-log {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .resolution-log li {
+    border-left: 2px solid var(--panel-border);
+    padding-left: 12px;
+  }
+
+  .resolution-log .log-date {
+    display: block;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 3px;
+  }
+
+  .resolution-log .log-note {
+    display: block;
+    color: var(--text-dim);
+    font-size: 13px;
+    line-height: 1.5;
   }
 </style>
 </head>
@@ -1001,9 +1033,34 @@
           <div class="panel-label">Status</div>
           <div class="value-text">${escapeHTML(humanize(ticket.status))}</div>
         </div>
+        <div class="panel-field">
+          ${resolutionLogHTML(ticket)}
+        </div>
       </div>
     `;
     document.getElementById('modal-overlay').hidden = false;
+  }
+
+  function resolutionLogHTML(ticket) {
+    if (ticket.status === 'open' || !ticket.resolution_log || !ticket.resolution_log.length) {
+      return `
+        <div class="panel-label">Resolution Steps</div>
+        <div class="value-text">No action taken yet.</div>
+      `;
+    }
+    const label = (ticket.status === 'verified_closed' || ticket.status === 'risk_accepted')
+      ? 'Steps Taken'
+      : 'Steps In Progress';
+    const items = ticket.resolution_log.map(step => `
+      <li>
+        <span class="log-date">${escapeHTML(step.date)}</span>
+        <span class="log-note">${escapeHTML(step.note)}</span>
+      </li>
+    `).join('');
+    return `
+      <div class="panel-label">${label}</div>
+      <ul class="resolution-log">${items}</ul>
+    `;
   }
 
   function closeTicketPanel() {
