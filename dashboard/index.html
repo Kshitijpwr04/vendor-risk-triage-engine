@@ -30,19 +30,56 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  header.top {
-    padding: 24px 32px 0;
+  /* --- Hero header --- */
+  header.hero {
+    padding: 56px 32px 0;
+    text-align: center;
     border-bottom: 1px solid var(--panel-border);
   }
 
-  header.top h1 {
-    margin: 0 0 4px;
-    font-size: 20px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
+  .hero-title {
+    margin: 0 0 10px;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
   }
 
-  header.top .subtitle {
+  .hero-byline {
+    margin: 0 0 36px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-dim);
+  }
+
+  .hero-methodology {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-bottom: 32px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-methodology p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--text-dim);
+  }
+
+  .hero-methodology strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .hero-honesty {
+    padding-top: 16px;
+    border-top: 1px solid var(--panel-border);
+  }
+
+  header.hero .subtitle {
     margin: 0 0 20px;
     font-size: 13px;
     color: var(--text-dim);
@@ -54,39 +91,49 @@
     top: 0;
     z-index: 20;
     display: flex;
-    gap: 4px;
-    padding: 0 32px;
+    justify-content: center;
+    padding: 20px 32px;
     background: var(--bg);
     border-bottom: 1px solid var(--panel-border);
   }
 
+  .tabbar-inner {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 760px;
+  }
+
   .tab-btn {
+    flex: 1;
     appearance: none;
-    background: none;
-    border: none;
-    border-bottom: 2px solid transparent;
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
     color: var(--text-dim);
-    font-size: 13.5px;
-    font-weight: 600;
-    padding: 14px 6px;
-    margin-right: 22px;
+    font-size: 15.5px;
+    font-weight: 700;
+    padding: 16px 12px;
     cursor: pointer;
-    transition: color 0.15s, border-color 0.15s;
+    transition: color 0.15s, border-color 0.15s, background 0.15s, box-shadow 0.15s;
   }
 
   .tab-btn:hover {
     color: var(--text);
+    border-color: var(--accent);
   }
 
   .tab-btn.active {
-    color: var(--text);
-    border-bottom-color: var(--accent);
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(77, 141, 255, 0.32);
   }
 
   main {
-    max-width: 1200px;
+    max-width: 1800px;
     margin: 0 auto;
-    padding: 28px 32px 60px;
+    padding: 28px 40px 60px;
   }
 
   section, .tab-panel > .filters-bar, .tab-panel > .board-grid {
@@ -143,7 +190,7 @@
   /* --- Metric cards --- */
   .metrics-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 14px;
   }
 
@@ -292,7 +339,7 @@
   /* --- Ticket board --- */
   .board-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 14px;
   }
 
@@ -541,15 +588,26 @@
 </style>
 </head>
 <body>
-  <header class="top">
-    <h1>Vendor Risk Triage — Dashboard</h1>
+  <header class="hero">
+    <h1 class="hero-title">Vendor Risk Triage Engine</h1>
+    <p class="hero-byline">Built by Kshitij Pawar</p>
+
+    <div class="hero-methodology">
+      <p><strong>What this does.</strong> Automated vendor security risk triage across NIST, HIPAA, PCI-DSS, and GDPR — ingests vendor data, generates and scores security questionnaire responses, auto-clears low-risk vendors, and raises severity-ranked findings for the rest.</p>
+      <p><strong>How findings get automated.</strong> A rule-based detection layer flags control gaps in questionnaire responses (hedge-language patterns plus structural checks like SOC 2 attestation status), then deterministic severity rules — not the detector itself — assign criticality based on control area, vendor data sensitivity, and real-world regulatory signal.</p>
+      <p><strong>How compliance mapping works.</strong> One shared question bank is tagged against each framework's specific controls, so a single vendor response gets evaluated against every framework that applies to that vendor.</p>
+      <p class="hero-honesty"><strong>On evaluation.</strong> Detector recall was 100% on known test cases but only 20% on an independent held-out set with novel phrasing — documented deliberately as a real limitation of rule-based detection, not smoothed over.</p>
+    </div>
+
     <p class="subtitle" id="subtitle">Loading…</p>
   </header>
 
   <nav class="tabbar" id="tabbar">
-    <button class="tab-btn active" data-tab="overview">Overview</button>
-    <button class="tab-btn" data-tab="tickets">Tickets</button>
-    <button class="tab-btn" data-tab="vendors">Vendors</button>
+    <div class="tabbar-inner">
+      <button class="tab-btn active" data-tab="overview">Overview</button>
+      <button class="tab-btn" data-tab="tickets">Tickets</button>
+      <button class="tab-btn" data-tab="vendors">Vendors</button>
+    </div>
   </nav>
 
   <div id="batch-strip-wrap">
